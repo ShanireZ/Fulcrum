@@ -26,7 +26,6 @@ __pycache__/
 # Local operating state; keep public benchmark inputs and vendor TLS fixtures.
 /.local/
 /.scratch/
-/vardata/
 /credentials/
 /.env
 /.env.*
